@@ -26,10 +26,16 @@ END = "<!-- SKILLS:END -->"
 
 
 def render_category_block(cat: str, skills: list[Skill]) -> str:
-    lines = [f"### {cat}  _({len(skills)})_", ""]
+    lines = [
+        f"<details>",
+        f"<summary><strong>{cat}</strong> &mdash; {len(skills)} skill(s)</summary>",
+        "",
+    ]
     for s in sorted(skills, key=lambda x: x.name):
         tag_str = ", ".join(f"`{t}`" for t in s.tags)
         lines.append(f"- [`{s.name}`]({s.path}) — {s.description}  \n  {tag_str}")
+    lines.append("")
+    lines.append("</details>")
     lines.append("")
     return "\n".join(lines)
 
