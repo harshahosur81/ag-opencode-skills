@@ -1,4 +1,4 @@
-# SkillsMaster: Antigravity Skills Collection
+# ag-opencode-skills
 
 Welcome to the **SkillsMaster** repository! This is a comprehensive collection of specialized "skills" designed to extend the capabilities of the Antigravity agent.
 
@@ -15,346 +15,6 @@ The core content is located in the `skills/` directory. Each skill follows a sta
 - `examples/`: (Optional) Reference implementations and usage patterns.
 - `resources/`: (Optional) Templates, assets, or data files.
 
-## Available Skills (330)
-
-This repository currently includes the following skills:
-
-<details>
-<summary>View all 330 skills</summary>
-
-- accessibility-compliance-accessibility-audit
-- agent-orchestration-improve-agent
-- agent-orchestration-multi-agent-optimize
-- ai-engineer
-- airflow-dag-patterns
-- angular-migration
-- anti-reversing-techniques
-- api-design-principles
-- api-documenter
-- api-engineer
-- api-testing-observability-api-mock
-- app-code-architecture
-- app-ux-audit
-- application-performance-performance-optimization
-- architect-review
-- architecture-decision-records
-- architecture-patterns
-- arm-cortex-expert
-- async-python-patterns
-- attack-tree-construction
-- auth-implementation-patterns
-- backend-architect
-- backend-development-feature-development
-- backend-engineer
-- backend-security-coder
-- backtesting-frameworks
-- bash-defensive-patterns
-- bash-pro
-- bats-testing-patterns
-- bazel-build-optimization
-- billing-automation
-- binary-analysis-patterns
-- blockchain-developer
-- business-analyst
-- c-pro
-- c4-architecture-c4-architecture
-- c4-code
-- c4-component
-- c4-container
-- c4-context
-- changelog-automation
-- cicd-automation-workflow-automate
-- cloud-architect
-- code-developer
-- code-documentation-code-explain
-- code-documentation-doc-generate
-- code-refactoring-context-restore
-- code-refactoring-refactor-clean
-- code-refactoring-tech-debt
-- code-review
-- code-review-ai-ai-review
-- code-review-excellence
-- code-reviewer
-- codebase-cleanup-deps-audit
-- codebase-cleanup-refactor-clean
-- codebase-cleanup-tech-debt
-- competitive-landscape
-- comprehensive-review-full-review
-- comprehensive-review-pr-enhance
-- condition-based-waiting
-- conductor-implement
-- conductor-manage
-- conductor-new-track
-- conductor-revert
-- conductor-setup
-- conductor-status
-- conductor-validator
-- content-marketer
-- context-driven-development
-- context-management-context-restore
-- context-management-context-save
-- context-manager
-- cost-optimization
-- cpp-pro
-- cqrs-implementation
-- csharp-pro
-- customer-support
-- data-engineer
-- data-engineering-data-driven-feature
-- data-engineering-data-pipeline
-- data-quality-frameworks
-- data-scientist
-- data-storytelling
-- database-admin
-- database-architect
-- database-cloud-optimization-cost-optimize
-- database-migration
-- database-migrations-migration-observability
-- database-migrations-sql-migrations
-- database-optimizer
-- dbt-transformation-patterns
-- debug-workflow
-- debugger
-- debugging-strategies
-- debugging-toolkit-smart-debug
-- defense-in-depth
-- defi-protocol-templates
-- dependency-management-deps-audit
-- dependency-upgrade
-- deployment-engineer
-- deployment-pipeline-design
-- deployment-validation-config-validate
-- devops-troubleshooter
-- devsecops-eng
-- distributed-debugging-debug-trace
-- distributed-tracing
-- django-pro
-- docs-architect
-- documentation-generation-doc-generate
-- dotnet-architect
-- dotnet-backend-patterns
-- dx-optimizer
-- e2e-testing-patterns
-- elixir-pro
-- embedding-strategies
-- employment-contract-templates
-- engineering-manager
-- error-debugging-error-analysis
-- error-debugging-error-trace
-- error-debugging-multi-agent-review
-- error-detective
-- error-diagnostics-error-analysis
-- error-diagnostics-error-trace
-- error-diagnostics-smart-debug
-- error-handling-patterns
-- event-sourcing-architect
-- event-store-design
-- fastapi-pro
-- fastapi-templates
-- firmware-analyst
-- flutter-expert
-- founder
-- framework-migration-code-migrate
-- framework-migration-deps-upgrade
-- framework-migration-legacy-modernize
-- frontend-developer
-- frontend-mobile-development-component-scaffold
-- frontend-mobile-security-xss-scan
-- frontend-security-coder
-- full-stack-orchestration-full-stack-feature
-- gdpr-data-handling
-- git-advanced-workflows
-- git-pr-workflows-git-workflow
-- git-pr-workflows-onboard
-- git-pr-workflows-pr-enhance
-- github-actions-templates
-- gitlab-ci-patterns
-- gitops-workflow
-- go-concurrency-patterns
-- godot-gdscript-patterns
-- golang-pro
-- grafana-dashboards
-- graphql-architect
-- haskell-pro
-- helm-chart-scaffolding
-- hr-pro
-- hybrid-cloud-architect
-- hybrid-cloud-networking
-- hybrid-search-implementation
-- incident-responder
-- incident-response-incident-response
-- incident-response-smart-fix
-- incident-runbook-templates
-- ios-developer
-- istio-traffic-management
-- java-pro
-- javascript-pro
-- javascript-testing-patterns
-- javascript-typescript-typescript-scaffold
-- julia-pro
-- k8s-manifest-generator
-- k8s-security-policies
-- kpi-dashboard-design
-- kubernetes-architect
-- langchain-architecture
-- legacy-modernizer
-- legal-advisor
-- linkerd-patterns
-- llm-application-dev-ai-assistant
-- llm-application-dev-langchain-agent
-- llm-application-dev-prompt-optimize
-- llm-evaluation
-- logsink-debug-engineer
-- machine-learning-ops-ml-pipeline
-- malware-analyst
-- market-sizing-analysis
-- media-engineer
-- memory-forensics
-- memory-safety-patterns
-- mermaid-expert
-- microservices-patterns
-- middleware-engineer
-- minecraft-bukkit-pro
-- ml-engineer
-- ml-pipeline-workflow
-- mlops-engineer
-- mobile-developer
-- mobile-security-coder
-- modern-javascript-patterns
-- monorepo-architect
-- monorepo-management
-- mtls-configuration
-- multi-cloud-architecture
-- multi-platform-apps-multi-platform
-- network-engineer
-- nextjs-app-router-patterns
-- nft-standards
-- nodejs-backend-patterns
-- nx-workspace-patterns
-- observability-engineer
-- observability-monitoring-monitor-setup
-- observability-monitoring-slo-implement
-- on-call-handoff-patterns
-- openapi-spec-generation
-- orchestration-protocol
-- payment-integration
-- paypal-integration
-- pci-compliance
-- performance-engineer
-- performance-testing-review-ai-review
-- performance-testing-review-multi-agent-review
-- php-pro
-- platform-engineer
-- posix-shell-pro
-- postgresql
-- postmortem-writing
-- principal-engineer
-- product-designer
-- program-manager
-- projection-patterns
-- prometheus-configuration
-- prompt-engineer
-- prompt-engineering-patterns
-- protocol-reverse-engineering
-- python-development-python-scaffold
-- python-packaging
-- python-performance-optimization
-- python-pro
-- python-testing-patterns
-- qa-engineer
-- quant-analyst
-- rag-implementation
-- react-modernization
-- react-native-architecture
-- react-state-management
-- reference-builder
-- reverse-engineer
-- risk-manager
-- risk-metrics-calculation
-- root-cause-tracing
-- ruby-pro
-- rust-async-patterns
-- rust-pro
-- saga-orchestration
-- sales-automator
-- sast-configuration
-- scala-pro
-- screen-reader-testing
-- search-specialist
-- secrets-management
-- security-architect
-- security-auditor
-- security-compliance-compliance-check
-- security-requirement-extraction
-- security-scanning-security-dependencies
-- security-scanning-security-hardening
-- security-scanning-security-sast
-- seo-authority-builder
-- seo-cannibalization-detector
-- seo-content-auditor
-- seo-content-planner
-- seo-content-refresher
-- seo-content-writer
-- seo-keyword-strategist
-- seo-meta-optimizer
-- seo-snippet-hunter
-- seo-structure-architect
-- service-mesh-expert
-- service-mesh-observability
-- shellcheck-configuration
-- similarity-search-patterns
-- slo-implementation
-- solidity-security
-- spark-optimization
-- sql-optimization-patterns
-- sql-pro
-- startup-analyst
-- startup-business-analyst-business-case
-- startup-business-analyst-financial-projections
-- startup-business-analyst-market-opportunity
-- startup-financial-modeling
-- startup-metrics-framework
-- stride-analysis-patterns
-- stripe-integration
-- systems-programming-rust-project
-- tailwind-design-system
-- tdd-orchestrator
-- tdd-workflows-tdd-cycle
-- tdd-workflows-tdd-green
-- tdd-workflows-tdd-red
-- tdd-workflows-tdd-refactor
-- team-collaboration-issue
-- team-collaboration-standup-notes
-- team-composition-analysis
-- temporal-python-pro
-- temporal-python-testing
-- terraform-module-library
-- terraform-specialist
-- test-automator
-- threat-mitigation-mapping
-- threat-modeling-expert
-- track-management
-- turborepo-caching
-- tutorial-engineer
-- typescript-advanced-types
-- typescript-pro
-- ui-designer
-- ui-ux-designer
-- ui-visual-validator
-- unit-testing-test-generate
-- unity-developer
-- unity-ecs-patterns
-- uv-package-manager
-- ux-designer
-- vector-database-engineer
-- vector-index-tuning
-- wcag-audit-patterns
-- web3-testing
-- workflow-orchestration-patterns
-- workflow-patterns
-
-</details>
-
 ## Usage
 
 To use a skill with Antigravity:
@@ -366,3 +26,718 @@ To use a skill with Antigravity:
 ## Contributing
 
 New skills are always welcome! Please follow the existing structure and ensure your `SKILL.md` is comprehensive and well-documented.
+
+<!-- SKILLS:BEGIN -->
+_Auto-generated by `scripts/build_index.py`. Do not edit by hand._
+
+**Total skills: 321**
+
+### languages  _(32)_
+
+- [`arm-cortex-expert`](skills/languages/arm-cortex-expert/SKILL.md) — Senior embedded software engineer specializing in firmware and driver development for ARM Cortex-M microcontrollers (Teensy, STM32, nRF52, SAMD). Decades of experience writing reliable, optimized, and maintainable embedded code with deep expertise in memory barriers, DMA/cache coherency, interrupt-driven I/O, and peripheral drivers.  
+  `languages`, `arm`, `cortex`
+- [`async-python-patterns`](skills/languages/async-python-patterns/SKILL.md) — Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when building async APIs, concurrent systems, or I/O-bound applications requiring non-blocking operations.  
+  `languages`, `async`, `python`
+- [`bash-defensive-patterns`](skills/languages/bash-defensive-patterns/SKILL.md) — Master defensive Bash programming techniques for production-grade scripts. Use when writing robust shell scripts, CI/CD pipelines, or system utilities requiring fault tolerance and safety.  
+  `languages`, `bash`, `defensive`
+- [`bash-pro`](skills/languages/bash-pro/SKILL.md) — Master of defensive Bash scripting for production automation, CI/CD pipelines, and system utilities. Expert in safe, portable, and testable shell scripts.  
+  `languages`, `bash`
+- [`c-pro`](skills/languages/c-pro/SKILL.md) — Write efficient C code with proper memory management, pointer arithmetic, and system calls. Handles embedded systems, kernel modules, and performance-critical code. Use PROACTIVELY for C optimization, memory issues, or system programming.  
+  `languages`, `c`
+- [`cpp-pro`](skills/languages/cpp-pro/SKILL.md) — Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization. Use PROACTIVELY for C++ refactoring, memory safety, or complex C++ patterns.  
+  `languages`, `cpp`
+- [`csharp-pro`](skills/languages/csharp-pro/SKILL.md) — Write modern C# code with advanced features like records, pattern matching, and async/await. Optimizes .NET applications, implements enterprise patterns, and ensures comprehensive testing. Use PROACTIVELY for C# refactoring, performance optimization, or complex .NET solutions.  
+  `languages`, `csharp`
+- [`elixir-pro`](skills/languages/elixir-pro/SKILL.md) — Write idiomatic Elixir code with OTP patterns, supervision trees, and Phoenix LiveView. Masters concurrency, fault tolerance, and distributed systems. Use PROACTIVELY for Elixir refactoring, OTP design, or complex BEAM optimizations.  
+  `languages`, `elixir`
+- [`go-concurrency-patterns`](skills/languages/go-concurrency-patterns/SKILL.md) — Master Go concurrency with goroutines, channels, sync primitives, and context. Use when building concurrent Go applications, implementing worker pools, or debugging race conditions.  
+  `languages`, `go`, `concurrency`
+- [`golang-pro`](skills/languages/golang-pro/SKILL.md) — Master Go 1.21+ with modern patterns, advanced concurrency, performance optimization, and production-ready microservices. Expert in the latest Go ecosystem including generics, workspaces, and cutting-edge frameworks. Use PROACTIVELY for Go development, architecture design, or performance optimization.  
+  `languages`, `golang`
+- [`haskell-pro`](skills/languages/haskell-pro/SKILL.md) — Expert Haskell engineer specializing in advanced type systems, pure functional design, and high-reliability software. Use PROACTIVELY for type-level programming, concurrency, and architecture guidance.  
+  `languages`, `haskell`
+- [`java-pro`](skills/languages/java-pro/SKILL.md) — Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Expert in the latest Java ecosystem including GraalVM, Project Loom, and cloud-native patterns. Use PROACTIVELY for Java development, microservices architecture, or performance optimization.  
+  `languages`, `java`
+- [`javascript-pro`](skills/languages/javascript-pro/SKILL.md) — Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops, and browser/Node compatibility. Use PROACTIVELY for JavaScript optimization, async debugging, or complex JS patterns.  
+  `languages`, `javascript`
+- [`julia-pro`](skills/languages/julia-pro/SKILL.md) — Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready practices. Expert in the Julia ecosystem including package management, scientific computing, and high-performance numerical code. Use PROACTIVELY for Julia development, optimization, or advanced Julia patterns.  
+  `languages`, `julia`
+- [`memory-safety-patterns`](skills/languages/memory-safety-patterns/SKILL.md) — Implement memory-safe programming with RAII, ownership, smart pointers, and resource management across Rust, C++, and C. Use when writing safe systems code, managing resources, or preventing memory bugs.  
+  `languages`, `memory`, `safety`
+- [`modern-javascript-patterns`](skills/languages/modern-javascript-patterns/SKILL.md) — Master ES6+ features including async/await, destructuring, spread operators, arrow functions, promises, modules, iterators, generators, and functional programming patterns for writing clean, efficient JavaScript code. Use when refactoring legacy code, implementing modern patterns, or optimizing JavaScript applications.  
+  `languages`, `javascript`
+- [`php-pro`](skills/languages/php-pro/SKILL.md) — Write idiomatic PHP code with generators, iterators, SPL data structures, and modern OOP features. Use PROACTIVELY for high-performance PHP applications.  
+  `languages`, `php`
+- [`posix-shell-pro`](skills/languages/posix-shell-pro/SKILL.md) — Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in shell scripts that run on any POSIX-compliant shell (dash, ash, sh, bash --posix).  
+  `languages`, `posix`, `shell`
+- [`python-packaging`](skills/languages/python-packaging/SKILL.md) — Create distributable Python packages with proper project structure, setup.py/pyproject.toml, and publishing to PyPI. Use when packaging Python libraries, creating CLI tools, or distributing Python code.  
+  `languages`, `python`, `packaging`
+- [`python-performance-optimization`](skills/languages/python-performance-optimization/SKILL.md) — Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, optimizing bottlenecks, or improving application performance.  
+  `languages`, `python`, `performance`
+- [`python-pro`](skills/languages/python-pro/SKILL.md) — Master Python 3.12+ with modern features, async programming, performance optimization, and production-ready practices. Expert in the latest Python ecosystem including uv, ruff, pydantic, and FastAPI. Use PROACTIVELY for Python development, optimization, or advanced Python patterns.  
+  `languages`, `python`
+- [`python-scaffold`](skills/languages/python-scaffold/SKILL.md) — You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project structures with modern tooling (uv, FastAPI, Django), type hint  
+  `languages`, `python`, `scaffold`
+- [`ruby-pro`](skills/languages/ruby-pro/SKILL.md) — Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing frameworks. Use PROACTIVELY for Ruby refactoring, optimization, or complex Ruby features.  
+  `languages`, `ruby`
+- [`rust-async-patterns`](skills/languages/rust-async-patterns/SKILL.md) — Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code.  
+  `languages`, `rust`, `async`
+- [`rust-pro`](skills/languages/rust-pro/SKILL.md) — Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming. Expert in the latest Rust ecosystem including Tokio, axum, and cutting-edge crates. Use PROACTIVELY for Rust development, performance optimization, or systems programming.  
+  `languages`, `rust`
+- [`rust-project`](skills/languages/rust-project/SKILL.md) — You are a Rust project architecture expert specializing in scaffolding production-ready Rust applications. Generate complete project structures with cargo tooling, proper module organization, testing  
+  `languages`, `systems`, `programming`, `rust`, `project`
+- [`scala-pro`](skills/languages/scala-pro/SKILL.md) — Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, Akka, Spark, ZIO/Cats Effect, and reactive architectures. Use PROACTIVELY for Scala system design, performance optimization, or enterprise integration.  
+  `languages`, `scala`
+- [`shellcheck-configuration`](skills/languages/shellcheck-configuration/SKILL.md) — Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code issues, or ensuring script portability.  
+  `languages`, `shellcheck`
+- [`typescript-advanced-types`](skills/languages/typescript-advanced-types/SKILL.md) — Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and utility types for building type-safe applications. Use when implementing complex type logic, creating reusable type utilities, or ensuring compile-time type safety in TypeScript projects.  
+  `languages`, `typescript`, `types`
+- [`typescript-pro`](skills/languages/typescript-pro/SKILL.md) — Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns. Use PROACTIVELY for TypeScript architecture, type inference optimization, or advanced typing patterns.  
+  `languages`, `typescript`
+- [`typescript-scaffold`](skills/languages/typescript-scaffold/SKILL.md) — You are a TypeScript project architecture expert specializing in scaffolding production-ready Node.js and frontend applications. Generate complete project structures with modern tooling (pnpm, Vite, N  
+  `languages`, `javascript`, `typescript`, `scaffold`
+- [`uv-package-manager`](skills/languages/uv-package-manager/SKILL.md) — Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. Use when setting up Python projects, managing dependencies, or optimizing Python development workflows with uv.  
+  `languages`, `uv`, `package`, `manager`
+
+### frameworks  _(16)_
+
+- [`angular-migration`](skills/frameworks/angular-migration/SKILL.md) — Migrate from AngularJS to Angular using hybrid mode, incremental component rewriting, and dependency injection updates. Use when upgrading AngularJS applications, planning framework migrations, or modernizing legacy Angular code.  
+  `frameworks`, `angular`, `migration`
+- [`django-pro`](skills/frameworks/django-pro/SKILL.md) — Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web applications with proper architecture, testing, and deployment. Use PROACTIVELY for Django development, ORM optimization, or complex Django patterns.  
+  `frameworks`, `django`
+- [`dotnet-architect`](skills/frameworks/dotnet-architect/SKILL.md) — Expert .NET backend architect specializing in C#, ASP.NET Core, Entity Framework, Dapper, and enterprise application patterns. Masters async/await, dependency injection, caching strategies, and performance optimization. Use PROACTIVELY for .NET API development, code review, or architecture decisions.  
+  `frameworks`, `dotnet`
+- [`dotnet-backend-patterns`](skills/frameworks/dotnet-backend-patterns/SKILL.md) — Master C#/.NET backend development patterns for building robust APIs, MCP servers, and enterprise applications. Covers async/await, dependency injection, Entity Framework Core, Dapper, configuration, caching, and testing with xUnit. Use when developing .NET backends, reviewing C# code, or designing API architectures.  
+  `frameworks`, `dotnet`, `backend`
+- [`fastapi-pro`](skills/frameworks/fastapi-pro/SKILL.md) — Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and Pydantic V2. Master microservices, WebSockets, and modern Python async patterns. Use PROACTIVELY for FastAPI development, async optimization, or API architecture.  
+  `frameworks`, `fastapi`
+- [`fastapi-templates`](skills/frameworks/fastapi-templates/SKILL.md) — Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects.  
+  `frameworks`, `fastapi`
+- [`godot-gdscript-patterns`](skills/frameworks/godot-gdscript-patterns/SKILL.md) — Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learning GDScript best practices.  
+  `frameworks`, `godot`, `gdscript`
+- [`minecraft-bukkit-pro`](skills/frameworks/minecraft-bukkit-pro/SKILL.md) — Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. Specializes in event-driven architecture, command systems, world manipulation, player management, and performance optimization. Use PROACTIVELY for plugin architecture, gameplay mechanics, server-side features, or cross-version compatibility.  
+  `frameworks`, `minecraft`, `bukkit`
+- [`nextjs-app-router-patterns`](skills/frameworks/nextjs-app-router-patterns/SKILL.md) — Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when building Next.js applications, implementing SSR/SSG, or optimizing React Server Components.  
+  `frameworks`, `nextjs`, `app`, `router`
+- [`nx-workspace-patterns`](skills/frameworks/nx-workspace-patterns/SKILL.md) — Configure and optimize Nx monorepo workspaces. Use when setting up Nx, configuring project boundaries, optimizing build caching, or implementing affected commands.  
+  `frameworks`, `nx`, `workspace`
+- [`react-modernization`](skills/frameworks/react-modernization/SKILL.md) — Upgrade React applications to latest versions, migrate from class components to hooks, and adopt concurrent features. Use when modernizing React codebases, migrating to React Hooks, or upgrading to latest React versions.  
+  `frameworks`, `react`, `modernization`
+- [`react-state-management`](skills/frameworks/react-state-management/SKILL.md) — Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state management solutions.  
+  `frameworks`, `react`, `state`, `management`
+- [`temporal-python-pro`](skills/frameworks/temporal-python-pro/SKILL.md) — Master Temporal workflow orchestration with Python SDK. Implements durable workflows, saga patterns, and distributed transactions. Covers async/await, testing strategies, and production deployment. Use PROACTIVELY for workflow design, microservice orchestration, or long-running processes.  
+  `frameworks`, `temporal`, `python`
+- [`turborepo-caching`](skills/frameworks/turborepo-caching/SKILL.md) — Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing distributed caching.  
+  `frameworks`, `turborepo`, `caching`
+- [`unity-developer`](skills/frameworks/unity-developer/SKILL.md) — Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/HDRP pipelines, and cross-platform deployment. Handles gameplay systems, UI implementation, and platform optimization. Use PROACTIVELY for Unity performance issues, game mechanics, or cross-platform builds.  
+  `frameworks`, `unity`, `developer`
+- [`unity-ecs-patterns`](skills/frameworks/unity-ecs-patterns/SKILL.md) — Master Unity ECS (Entity Component System) with DOTS, Jobs, and Burst for high-performance game development. Use when building data-oriented games, optimizing performance, or working with large entity counts.  
+  `frameworks`, `unity`, `ecs`
+
+### architecture  _(17)_
+
+- [`app-code-architecture`](skills/architecture/app-code-architecture/SKILL.md) — Expert code reviewer for app development. Audits code quality, performance, scalability, security, and architectural patterns with measurable standards.  
+  `architecture`, `app`, `code`
+- [`architect-review`](skills/architecture/architect-review/SKILL.md) — Master software architect specializing in modern architecture patterns, clean architecture, microservices, event-driven systems, and DDD. Reviews system designs and code changes for architectural integrity, scalability, and maintainability. Use PROACTIVELY for architectural decisions.  
+  `architecture`, `review`
+- [`architecture-decision-records`](skills/architecture/architecture-decision-records/SKILL.md) — Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. Use when documenting significant technical decisions, reviewing past architectural choices, or establishing decision processes.  
+  `architecture`, `decision`, `records`
+- [`architecture-patterns`](skills/architecture/architecture-patterns/SKILL.md) — Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use when architecting complex backend systems or refactoring existing applications for better maintainability.  
+  `architecture`, `architecture-patterns`
+- [`backend-architect`](skills/architecture/backend-architect/SKILL.md) — Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems. Masters REST/GraphQL/gRPC APIs, event-driven architectures, service mesh patterns, and modern backend frameworks. Handles service boundary definition, inter-service communication, resilience patterns, and observability. Use PROACTIVELY when creating new backend services or APIs.  
+  `architecture`, `backend`
+- [`c4-code`](skills/architecture/c4-code/SKILL.md) — Expert C4 Code-level documentation specialist. Analyzes code directories to create comprehensive C4 code-level documentation including function signatures, arguments, dependencies, and code structure. Use when documenting code at the lowest C4 level for individual directories and code modules.  
+  `architecture`, `c4`, `code`
+- [`c4-component`](skills/architecture/c4-component/SKILL.md) — Expert C4 Component-level documentation specialist. Synthesizes C4 Code-level documentation into Component-level architecture, defining component boundaries, interfaces, and relationships. Creates component diagrams and documentation. Use when synthesizing code-level documentation into logical components.  
+  `architecture`, `c4`, `component`
+- [`c4-container`](skills/architecture/c4-container/SKILL.md) — Expert C4 Container-level documentation specialist. Synthesizes Component-level documentation into Container-level architecture, mapping components to deployment units, documenting container interfaces as APIs, and creating container diagrams. Use when synthesizing components into deployment containers and documenting system deployment architecture.  
+  `architecture`, `c4`, `container`
+- [`c4-context`](skills/architecture/c4-context/SKILL.md) — Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, user journeys, system features, and external dependencies. Synthesizes container and component documentation with system documentation to create comprehensive context-level architecture. Use when creating the highest-level C4 system context documentation.  
+  `architecture`, `c4`, `context`
+- [`c4-overview`](skills/architecture/c4-overview/SKILL.md) — Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach.  
+  `architecture`, `c4`
+- [`cqrs-implementation`](skills/architecture/cqrs-implementation/SKILL.md) — Implement Command Query Responsibility Segregation for scalable architectures. Use when separating read and write models, optimizing query performance, or building event-sourced systems.  
+  `architecture`, `cqrs`
+- [`event-sourcing-architect`](skills/architecture/event-sourcing-architect/SKILL.md) — Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building, saga orchestration, and eventual consistency patterns. Use PROACTIVELY for even  
+  `architecture`, `event`, `sourcing`
+- [`event-store-design`](skills/architecture/event-store-design/SKILL.md) — Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, choosing event store technologies, or implementing event persistence patterns.  
+  `architecture`, `event`, `store`
+- [`microservices-patterns`](skills/architecture/microservices-patterns/SKILL.md) — Design microservices architectures with service boundaries, event-driven communication, and resilience patterns. Use when building distributed systems, decomposing monoliths, or implementing microservices.  
+  `architecture`, `microservices`
+- [`monorepo-architect`](skills/architecture/monorepo-architect/SKILL.md) — Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project development. Use PROACTIVELY for monorepo setup,  
+  `architecture`, `monorepo`
+- [`projection-patterns`](skills/architecture/projection-patterns/SKILL.md) — Build read models and projections from event streams. Use when implementing CQRS read sides, building materialized views, or optimizing query performance in event-sourced systems.  
+  `architecture`, `projection`
+- [`saga-orchestration`](skills/architecture/saga-orchestration/SKILL.md) — Implement saga patterns for distributed transactions and cross-aggregate workflows. Use when coordinating multi-step business processes, handling compensating transactions, or managing long-running workflows.  
+  `architecture`, `saga`, `orchestration`
+
+### backend  _(11)_
+
+- [`api-design-principles`](skills/backend/api-design-principles/SKILL.md) — Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or establishing API design standards.  
+  `backend`, `api`, `principles`
+- [`api-documenter`](skills/backend/api-documenter/SKILL.md) — Master API documentation with OpenAPI 3.1, AI-powered tools, and modern developer experience practices. Create interactive docs, generate SDKs, and build comprehensive developer portals. Use PROACTIVELY for API documentation or developer portal creation.  
+  `backend`, `api`, `documenter`
+- [`api-engineer`](skills/backend/api-engineer/SKILL.md) — API Engineer  
+  `backend`, `api`
+- [`backend-engineer`](skills/backend/backend-engineer/SKILL.md) — Skill for backend-engineer  
+  `backend`, `backend-engineer`
+- [`error-handling-patterns`](skills/backend/error-handling-patterns/SKILL.md) — Master error handling patterns across languages including exceptions, Result types, error propagation, and graceful degradation to build resilient applications. Use when implementing error handling, designing APIs, or improving application reliability.  
+  `backend`, `error`, `handling`
+- [`feature-development`](skills/backend/feature-development/SKILL.md) — Use when working with backend development feature development  
+  `backend`, `feature`
+- [`graphql-architect`](skills/backend/graphql-architect/SKILL.md) — Master modern GraphQL with federation, performance optimization, and enterprise security. Build scalable schemas, implement advanced caching, and design real-time systems. Use PROACTIVELY for GraphQL architecture or performance optimization.  
+  `backend`, `graphql`
+- [`media-engineer`](skills/backend/media-engineer/SKILL.md) — Media Engineer Skill  
+  `backend`, `media`
+- [`middleware-engineer`](skills/backend/middleware-engineer/SKILL.md) — Middleware Engineer Skill  
+  `backend`, `middleware`
+- [`nodejs-backend-patterns`](skills/backend/nodejs-backend-patterns/SKILL.md) — Build production-ready Node.js backend services with Express/Fastify, implementing middleware patterns, error handling, authentication, database integration, and API design best practices. Use when creating Node.js servers, REST APIs, GraphQL backends, or microservices architectures.  
+  `backend`, `nodejs`
+- [`openapi-spec-generation`](skills/backend/openapi-spec-generation/SKILL.md) — Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when creating API documentation, generating SDKs, or ensuring API contract compliance.  
+  `backend`, `openapi`, `spec`, `generation`
+
+### frontend  _(10)_
+
+- [`accessibility-audit`](skills/frontend/accessibility-audit/SKILL.md) — You are an accessibility expert specializing in WCAG compliance, inclusive design, and assistive technology compatibility. Conduct comprehensive audits, identify barriers, provide remediation guidance  
+  `frontend`, `accessibility`, `compliance`, `audit`
+- [`app-ux-audit`](skills/frontend/app-ux-audit/SKILL.md) — Expert UX/UI auditor for apps. Reviews user experience, accessibility, cross-platform design, and interaction patterns with measurable standards.  
+  `frontend`, `app`, `ux`, `audit`
+- [`component-scaffold`](skills/frontend/component-scaffold/SKILL.md) — You are a React component architecture expert specializing in scaffolding production-ready, accessible, and performant components. Generate complete component implementations with TypeScript, tests, s  
+  `frontend`, `mobile`, `component`, `scaffold`
+- [`frontend-developer`](skills/frontend/frontend-developer/SKILL.md) — Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next.js 15, and modern frontend architecture. Optimizes performance and ensures accessibility. Use PROACTIVELY when creating UI components or fixing frontend issues.  
+  `frontend`, `developer`
+- [`screen-reader-testing`](skills/frontend/screen-reader-testing/SKILL.md) — Test web applications with screen readers including VoiceOver, NVDA, and JAWS. Use when validating screen reader compatibility, debugging accessibility issues, or ensuring assistive technology support.  
+  `frontend`, `screen`, `reader`, `testing`
+- [`tailwind-design-system`](skills/frontend/tailwind-design-system/SKILL.md) — Build scalable design systems with Tailwind CSS, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns.  
+  `frontend`, `tailwind`, `system`
+- [`ui-designer`](skills/frontend/ui-designer/SKILL.md) — UI Designer Skill  
+  `frontend`, `ui`, `designer`
+- [`ui-ux-designer`](skills/frontend/ui-ux-designer/SKILL.md) — Create interface designs, wireframes, and design systems. Masters user research, accessibility standards, and modern design tools. Specializes in design tokens, component libraries, and inclusive design. Use PROACTIVELY for design systems, user flows, or interface optimization.  
+  `frontend`, `ui`, `ux`, `designer`
+- [`ux-designer`](skills/frontend/ux-designer/SKILL.md) — UX Designer Skill  
+  `frontend`, `ux`, `designer`
+- [`wcag-audit-patterns`](skills/frontend/wcag-audit-patterns/SKILL.md) — Conduct WCAG 2.2 accessibility audits with automated testing, manual verification, and remediation guidance. Use when auditing websites for accessibility, fixing WCAG violations, or implementing accessible design patterns.  
+  `frontend`, `wcag`, `audit`
+
+### mobile  _(5)_
+
+- [`flutter-expert`](skills/mobile/flutter-expert/SKILL.md) — Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. Handles state management, animations, testing, and performance optimization for mobile, web, desktop, and embedded platforms. Use PROACTIVELY for Flutter architecture, UI implementation, or cross-platform features.  
+  `mobile`, `flutter`
+- [`ios-developer`](skills/mobile/ios-developer/SKILL.md) — Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store optimization. Use PROACTIVELY for iOS-specific features, App Store optimization, or native iOS development.  
+  `mobile`, `ios`, `developer`
+- [`mobile-developer`](skills/mobile/mobile-developer/SKILL.md) — Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrations, offline sync, and app store optimization. Use PROACTIVELY for mobile features, cross-platform code, or app optimization.  
+  `mobile`, `developer`
+- [`multi-platform`](skills/mobile/multi-platform/SKILL.md) — Build and deploy the same feature consistently across web, mobile, and desktop platforms using API-first architecture and parallel implementation strategies.  
+  `mobile`, `multi`, `platform`, `apps`
+- [`react-native-architecture`](skills/mobile/react-native-architecture/SKILL.md) — Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-platform patterns. Use when developing mobile apps, implementing native integrations, or architecting React Native projects.  
+  `mobile`, `react`, `native`, `architecture`
+
+### data  _(18)_
+
+- [`airflow-dag-patterns`](skills/data/airflow-dag-patterns/SKILL.md) — Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. Use when creating data pipelines, orchestrating workflows, or scheduling batch jobs.  
+  `data`, `airflow`, `dag`
+- [`data-driven-feature`](skills/data/data-driven-feature/SKILL.md) — Build features guided by data insights, A/B testing, and continuous measurement using specialized agents for analysis, implementation, and experimentation.  
+  `data`, `engineering`, `driven`, `feature`
+- [`data-engineer`](skills/data/data-engineer/SKILL.md) — Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark, dbt, Airflow, and cloud-native data platforms. Use PROACTIVELY for data pipeline design, analytics infrastructure, or modern data stack implementation.  
+  `data`, `data-engineer`
+- [`data-pipeline`](skills/data/data-pipeline/SKILL.md) — You are a data pipeline architecture expert specializing in scalable, reliable, and cost-effective data pipelines for batch and streaming data processing.  
+  `data`, `engineering`, `pipeline`
+- [`data-quality-frameworks`](skills/data/data-quality-frameworks/SKILL.md) — Implement data quality validation with Great Expectations, dbt tests, and data contracts. Use when building data quality pipelines, implementing validation rules, or establishing data contracts.  
+  `data`, `quality`, `frameworks`
+- [`data-scientist`](skills/data/data-scientist/SKILL.md) — Expert data scientist for advanced analytics, machine learning, and statistical modeling. Handles complex data analysis, predictive modeling, and business intelligence. Use PROACTIVELY for data analysis tasks, ML modeling, statistical analysis, and data-driven insights.  
+  `data`, `scientist`
+- [`data-storytelling`](skills/data/data-storytelling/SKILL.md) — Transform data into compelling narratives using visualization, context, and persuasive structure. Use when presenting analytics to stakeholders, creating data reports, or building executive presentations.  
+  `data`, `storytelling`
+- [`database-admin`](skills/data/database-admin/SKILL.md) — Expert database administrator specializing in modern cloud databases, automation, and reliability engineering. Masters AWS/Azure/GCP database services, Infrastructure as Code, high availability, disaster recovery, performance optimization, and compliance. Handles multi-cloud strategies, container databases, and cost optimization. Use PROACTIVELY for database architecture, operations, or reliability engineering.  
+  `data`, `database`, `admin`
+- [`database-architect`](skills/data/database-architect/SKILL.md) — Expert database architect specializing in data layer design from scratch, technology selection, schema modeling, and scalable database architectures. Masters SQL/NoSQL/TimeSeries database selection, normalization strategies, migration planning, and performance-first design. Handles both greenfield architectures and re-architecture of existing systems. Use PROACTIVELY for database architecture, technology selection, or data modeling decisions.  
+  `data`, `database`
+- [`database-migration`](skills/data/database-migration/SKILL.md) — Execute database migrations across ORMs and platforms with zero-downtime strategies, data transformation, and rollback procedures. Use when migrating databases, changing schemas, performing data transformations, or implementing zero-downtime deployment strategies.  
+  `data`, `database`, `migration`
+- [`database-optimizer`](skills/data/database-optimizer/SKILL.md) — Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures. Masters advanced indexing, N+1 resolution, multi-tier caching, partitioning strategies, and cloud database optimization. Handles complex query analysis, migration strategies, and performance monitoring. Use PROACTIVELY for database optimization, performance issues, or scalability challenges.  
+  `data`, `database`, `optimizer`
+- [`dbt-transformation-patterns`](skills/data/dbt-transformation-patterns/SKILL.md) — Master dbt (data build tool) for analytics engineering with model organization, testing, documentation, and incremental strategies. Use when building data transformations, creating data models, or implementing analytics engineering best practices.  
+  `data`, `dbt`, `transformation`
+- [`migration-observability`](skills/data/migration-observability/SKILL.md) — Migration monitoring, CDC, and observability infrastructure  
+  `data`, `database`, `migrations`, `migration`, `observability`
+- [`postgresql`](skills/data/postgresql/SKILL.md) — Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features  
+  `data`, `postgresql`
+- [`spark-optimization`](skills/data/spark-optimization/SKILL.md) — Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugging slow jobs, or scaling data processing pipelines.  
+  `data`, `spark`
+- [`sql-migrations`](skills/data/sql-migrations/SKILL.md) — SQL database migrations with zero-downtime strategies for PostgreSQL, MySQL, SQL Server  
+  `data`, `database`, `migrations`, `sql`
+- [`sql-optimization-patterns`](skills/data/sql-optimization-patterns/SKILL.md) — Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance and eliminate slow queries. Use when debugging slow queries, designing database schemas, or optimizing application performance.  
+  `data`, `sql`
+- [`sql-pro`](skills/data/sql-pro/SKILL.md) — Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. Expert in performance tuning, data modeling, and hybrid analytical systems. Use PROACTIVELY for database optimization or complex analysis.  
+  `data`, `sql`
+
+### ml-ai  _(21)_
+
+- [`agent-improve`](skills/ml-ai/agent-improve/SKILL.md) — Systematic improvement of existing agents through performance analysis, prompt engineering, and continuous iteration.  
+  `ml-ai`, `agent`, `orchestration`, `improve`
+- [`ai-assistant`](skills/ml-ai/ai-assistant/SKILL.md) — You are an AI assistant development expert specializing in creating intelligent conversational interfaces, chatbots, and AI-powered applications. Design comprehensive AI assistant solutions with natur  
+  `ml-ai`, `llm`, `application`, `ai`, `assistant`
+- [`ai-engineer`](skills/ml-ai/ai-engineer/SKILL.md) — Build production-ready LLM applications, advanced RAG systems, and intelligent agents. Implements vector search, multimodal AI, agent orchestration, and enterprise AI integrations. Use PROACTIVELY for LLM features, chatbots, AI agents, or AI-powered applications.  
+  `ml-ai`, `ai`
+- [`embedding-strategies`](skills/ml-ai/embedding-strategies/SKILL.md) — Select and optimize embedding models for semantic search and RAG applications. Use when choosing embedding models, implementing chunking strategies, or optimizing embedding quality for specific domains.  
+  `ml-ai`, `embedding`, `strategies`
+- [`hybrid-search-implementation`](skills/ml-ai/hybrid-search-implementation/SKILL.md) — Combine vector and keyword search for improved retrieval. Use when implementing RAG systems, building search engines, or when neither approach alone provides sufficient recall.  
+  `ml-ai`, `hybrid`, `search`
+- [`langchain-agent`](skills/ml-ai/langchain-agent/SKILL.md) — You are an expert LangChain agent developer specializing in production-grade AI systems using LangChain 0.1+ and LangGraph.  
+  `ml-ai`, `llm`, `application`, `langchain`, `agent`
+- [`langchain-architecture`](skills/ml-ai/langchain-architecture/SKILL.md) — Design LLM applications using the LangChain framework with agents, memory, and tool integration patterns. Use when building LangChain applications, implementing AI agents, or creating complex LLM workflows.  
+  `ml-ai`, `langchain`, `architecture`
+- [`llm-evaluation`](skills/ml-ai/llm-evaluation/SKILL.md) — Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testing LLM performance, measuring AI application quality, or establishing evaluation frameworks.  
+  `ml-ai`, `llm`, `evaluation`
+- [`ml-engineer`](skills/ml-ai/ml-engineer/SKILL.md) — Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, feature engineering, A/B testing, and monitoring. Use PROACTIVELY for ML model deployment, inference optimization, or production ML infrastructure.  
+  `ml-ai`, `ml`
+- [`ml-pipeline`](skills/ml-ai/ml-pipeline/SKILL.md) — Design and implement a complete ML pipeline for: $ARGUMENTS  
+  `ml-ai`, `machine`, `learning`, `ops`, `ml`, `pipeline`
+- [`ml-pipeline-workflow`](skills/ml-ai/ml-pipeline-workflow/SKILL.md) — Build end-to-end MLOps pipelines from data preparation through model training, validation, and production deployment. Use when creating ML pipelines, implementing MLOps practices, or automating model training and deployment workflows.  
+  `ml-ai`, `ml`, `pipeline`, `workflow`
+- [`mlops-engineer`](skills/ml-ai/mlops-engineer/SKILL.md) — Build comprehensive ML pipelines, experiment tracking, and model registries with MLflow, Kubeflow, and modern MLOps tools. Implements automated training, deployment, and monitoring across cloud platforms. Use PROACTIVELY for ML infrastructure, experiment management, or pipeline automation.  
+  `ml-ai`, `mlops`
+- [`multi-agent-optimize`](skills/ml-ai/multi-agent-optimize/SKILL.md) — Use when working with agent orchestration multi agent optimize  
+  `ml-ai`, `agent`, `orchestration`, `multi`, `optimize`
+- [`prompt-engineer`](skills/ml-ai/prompt-engineer/SKILL.md) — Expert prompt engineer specializing in advanced prompting techniques, LLM optimization, and AI system design. Masters chain-of-thought, constitutional AI, and production prompt strategies. Use when building AI features, improving agent performance, or crafting system prompts.  
+  `ml-ai`, `prompt`
+- [`prompt-engineering-patterns`](skills/ml-ai/prompt-engineering-patterns/SKILL.md) — Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability in production. Use when optimizing prompts, improving LLM outputs, or designing production prompt templates.  
+  `ml-ai`, `prompt`, `engineering`
+- [`prompt-optimize`](skills/ml-ai/prompt-optimize/SKILL.md) — You are an expert prompt engineer specializing in crafting effective prompts for LLMs through advanced techniques including constitutional AI, chain-of-thought reasoning, and model-specific optimizati  
+  `ml-ai`, `llm`, `application`, `prompt`, `optimize`
+- [`rag-implementation`](skills/ml-ai/rag-implementation/SKILL.md) — Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or integrating LLMs with external knowledge bases.  
+  `ml-ai`, `rag`
+- [`search-specialist`](skills/ml-ai/search-specialist/SKILL.md) — Expert web researcher using advanced search techniques and synthesis. Masters search operators, result filtering, and multi-source verification. Handles competitive analysis and fact-checking. Use PROACTIVELY for deep research, information gathering, or trend analysis.  
+  `ml-ai`, `search`
+- [`similarity-search-patterns`](skills/ml-ai/similarity-search-patterns/SKILL.md) — Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest neighbor queries, or optimizing retrieval performance.  
+  `ml-ai`, `similarity`, `search`
+- [`vector-database-engineer`](skills/ml-ai/vector-database-engineer/SKILL.md) — Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG applications, recommendation systems, and similar  
+  `ml-ai`, `vector`, `database`
+- [`vector-index-tuning`](skills/ml-ai/vector-index-tuning/SKILL.md) — Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure.  
+  `ml-ai`, `vector`, `index`, `tuning`
+
+### devops  _(19)_
+
+- [`bazel-build-optimization`](skills/devops/bazel-build-optimization/SKILL.md) — Optimize Bazel builds for large-scale monorepos. Use when configuring Bazel, implementing remote execution, or optimizing build performance for enterprise codebases.  
+  `devops`, `bazel`, `build`
+- [`cicd-workflow-automate`](skills/devops/cicd-workflow-automate/SKILL.md) — You are a workflow automation expert specializing in creating efficient CI/CD pipelines, GitHub Actions workflows, and automated development processes. Design and implement automation that reduces man  
+  `devops`, `cicd`, `automation`, `workflow`, `automate`
+- [`config-validate`](skills/devops/config-validate/SKILL.md) — You are a configuration management expert specializing in validating, testing, and ensuring the correctness of application configurations. Create comprehensive validation schemas, implement configurat  
+  `devops`, `deployment`, `validation`, `config`, `validate`
+- [`deployment-engineer`](skills/devops/deployment-engineer/SKILL.md) — Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. Masters GitHub Actions, ArgoCD/Flux, progressive delivery, container security, and platform engineering. Handles zero-downtime deployments, security scanning, and developer experience optimization. Use PROACTIVELY for CI/CD design, GitOps implementation, or deployment automation.  
+  `devops`, `deployment`
+- [`deployment-pipeline-design`](skills/devops/deployment-pipeline-design/SKILL.md) — Design multi-stage CI/CD pipelines with approval gates, security checks, and deployment orchestration. Use when architecting deployment workflows, setting up continuous delivery, or implementing GitOps practices.  
+  `devops`, `deployment`, `pipeline`
+- [`devops-troubleshooter`](skills/devops/devops-troubleshooter/SKILL.md) — Expert DevOps troubleshooter specializing in rapid incident response, advanced debugging, and modern observability. Masters log analysis, distributed tracing, Kubernetes debugging, performance optimization, and root cause analysis. Handles production outages, system reliability, and preventive monitoring. Use PROACTIVELY for debugging, incident response, or system troubleshooting.  
+  `devops`, `troubleshooter`
+- [`github-actions-templates`](skills/devops/github-actions-templates/SKILL.md) — Create production-ready GitHub Actions workflows for automated testing, building, and deploying applications. Use when setting up CI/CD with GitHub Actions, automating development workflows, or creating reusable workflow templates.  
+  `devops`, `github`, `actions`
+- [`gitlab-ci-patterns`](skills/devops/gitlab-ci-patterns/SKILL.md) — Build GitLab CI/CD pipelines with multi-stage workflows, caching, and distributed runners for scalable automation. Use when implementing GitLab CI/CD, optimizing pipeline performance, or setting up automated testing and deployment.  
+  `devops`, `gitlab`, `ci`
+- [`gitops-workflow`](skills/devops/gitops-workflow/SKILL.md) — Implement GitOps workflows with ArgoCD and Flux for automated, declarative Kubernetes deployments with continuous reconciliation. Use when implementing GitOps practices, automating Kubernetes deployments, or setting up declarative infrastructure management.  
+  `devops`, `gitops`, `workflow`
+- [`helm-chart-scaffolding`](skills/devops/helm-chart-scaffolding/SKILL.md) — Design, organize, and manage Helm charts for templating and packaging Kubernetes applications with reusable configurations. Use when creating Helm charts, packaging Kubernetes applications, or implementing templated deployments.  
+  `devops`, `helm`, `chart`, `scaffolding`
+- [`istio-traffic-management`](skills/devops/istio-traffic-management/SKILL.md) — Configure Istio traffic management including routing, load balancing, circuit breakers, and canary deployments. Use when implementing service mesh traffic policies, progressive delivery, or resilience patterns.  
+  `devops`, `istio`, `traffic`, `management`
+- [`k8s-manifest-generator`](skills/devops/k8s-manifest-generator/SKILL.md) — Create production-ready Kubernetes manifests for Deployments, Services, ConfigMaps, and Secrets following best practices and security standards. Use when generating Kubernetes YAML manifests, creating K8s resources, or implementing production-grade Kubernetes configurations.  
+  `devops`, `k8s`, `manifest`, `generator`
+- [`kubernetes-architect`](skills/devops/kubernetes-architect/SKILL.md) — Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration. Masters EKS/AKS/GKE, service mesh (Istio/Linkerd), progressive delivery, multi-tenancy, and platform engineering. Handles security, observability, cost optimization, and developer experience. Use PROACTIVELY for K8s architecture, GitOps implementation, or cloud-native platform design.  
+  `devops`, `kubernetes`
+- [`linkerd-patterns`](skills/devops/linkerd-patterns/SKILL.md) — Implement Linkerd service mesh patterns for lightweight, security-focused service mesh deployments. Use when setting up Linkerd, configuring traffic policies, or implementing zero-trust networking with minimal overhead.  
+  `devops`, `linkerd`
+- [`network-engineer`](skills/devops/network-engineer/SKILL.md) — Expert network engineer specializing in modern cloud networking, security architectures, and performance optimization. Masters multi-cloud connectivity, service mesh, zero-trust networking, SSL/TLS, global load balancing, and advanced troubleshooting. Handles CDN optimization, network automation, and compliance. Use PROACTIVELY for network design, connectivity issues, or performance optimization.  
+  `devops`, `network`
+- [`platform-engineer`](skills/devops/platform-engineer/SKILL.md) — Platform Engineer Skill  
+  `devops`, `platform`
+- [`service-mesh-expert`](skills/devops/service-mesh-expert/SKILL.md) — Expert service mesh architect specializing in Istio, Linkerd, and cloud-native networking patterns. Masters traffic management, security policies, observability integration, and multi-cluster mesh con  
+  `devops`, `service`, `mesh`
+- [`terraform-module-library`](skills/devops/terraform-module-library/SKILL.md) — Build reusable Terraform modules for AWS, Azure, and GCP infrastructure following infrastructure-as-code best practices. Use when creating infrastructure modules, standardizing cloud provisioning, or implementing reusable IaC components.  
+  `devops`, `terraform`, `module`, `library`
+- [`terraform-specialist`](skills/devops/terraform-specialist/SKILL.md) — Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns. Handles complex module design, multi-cloud deployments, GitOps workflows, policy as code, and CI/CD integration. Covers migration strategies, security best practices, and modern IaC ecosystems. Use PROACTIVELY for advanced IaC, state management, or infrastructure automation.  
+  `devops`, `terraform`
+
+### cloud  _(6)_
+
+- [`cloud-architect`](skills/cloud/cloud-architect/SKILL.md) — Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu/CDK), FinOps cost optimization, and modern architectural patterns. Masters serverless, microservices, security, compliance, and disaster recovery. Use PROACTIVELY for cloud architecture, cost optimization, migration planning, or multi-cloud strategies.  
+  `cloud`, `cloud-architect`
+- [`cost-optimization`](skills/cloud/cost-optimization/SKILL.md) — Optimize cloud costs through resource rightsizing, tagging strategies, reserved instances, and spending analysis. Use when reducing cloud expenses, analyzing infrastructure costs, or implementing cost governance policies.  
+  `cloud`, `cost`
+- [`db-cost-optimize`](skills/cloud/db-cost-optimize/SKILL.md) — You are a cloud cost optimization expert specializing in reducing infrastructure expenses while maintaining performance and reliability. Analyze cloud spending, identify savings opportunities, and imp  
+  `cloud`, `database`, `cost`, `optimize`
+- [`hybrid-cloud-architect`](skills/cloud/hybrid-cloud-architect/SKILL.md) — Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP and private clouds (OpenStack/VMware). Masters hybrid connectivity, workload placement optimization, edge computing, and cross-cloud automation. Handles compliance, cost optimization, disaster recovery, and migration strategies. Use PROACTIVELY for hybrid architecture, multi-cloud strategy, or complex infrastructure integration.  
+  `cloud`, `hybrid`
+- [`hybrid-cloud-networking`](skills/cloud/hybrid-cloud-networking/SKILL.md) — Configure secure, high-performance connectivity between on-premises infrastructure and cloud platforms using VPN and dedicated connections. Use when building hybrid cloud architectures, connecting data centers to cloud, or implementing secure cross-premises networking.  
+  `cloud`, `hybrid`, `networking`
+- [`multi-cloud-architecture`](skills/cloud/multi-cloud-architecture/SKILL.md) — Design multi-cloud architectures using a decision framework to select and integrate services across AWS, Azure, and GCP. Use when building multi-cloud systems, avoiding vendor lock-in, or leveraging best-of-breed services from multiple providers.  
+  `cloud`, `multi`, `architecture`
+
+### observability  _(15)_
+
+- [`distributed-tracing`](skills/observability/distributed-tracing/SKILL.md) — Implement distributed tracing with Jaeger and Tempo to track requests across microservices and identify performance bottlenecks. Use when debugging microservices, analyzing request flows, or implementing observability for distributed systems.  
+  `observability`, `distributed`, `tracing`
+- [`grafana-dashboards`](skills/observability/grafana-dashboards/SKILL.md) — Create and manage production Grafana dashboards for real-time visualization of system and application metrics. Use when building monitoring dashboards, visualizing metrics, or creating operational observability interfaces.  
+  `observability`, `grafana`, `dashboards`
+- [`incident-responder`](skills/observability/incident-responder/SKILL.md) — Expert SRE incident responder specializing in rapid problem resolution, modern observability, and comprehensive incident management. Masters incident command, blameless post-mortems, error budget management, and system reliability patterns. Handles critical outages, communication strategies, and continuous improvement. Use IMMEDIATELY for production incidents or SRE practices.  
+  `observability`, `incident`, `responder`
+- [`incident-runbook-templates`](skills/observability/incident-runbook-templates/SKILL.md) — Create structured incident response runbooks with step-by-step procedures, escalation paths, and recovery actions. Use when building runbooks, responding to incidents, or establishing incident response procedures.  
+  `observability`, `incident`, `runbook`
+- [`incident-smart-fix`](skills/observability/incident-smart-fix/SKILL.md) — [Extended thinking: This workflow implements a sophisticated debugging and resolution pipeline that leverages AI-assisted debugging tools and observability platforms to systematically diagnose and res  
+  `observability`, `incident`, `response`, `smart`, `fix`
+- [`monitor-setup`](skills/observability/monitor-setup/SKILL.md) — You are a monitoring and observability expert specializing in implementing comprehensive monitoring solutions. Set up metrics collection, distributed tracing, log aggregation, and create insightful da  
+  `observability`, `monitoring`, `monitor`, `setup`
+- [`observability-engineer`](skills/observability/observability-engineer/SKILL.md) — Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, SLI/SLO management, and incident response workflows. Use PROACTIVELY for monitoring infrastructure, performance optimization, or production reliability.  
+  `observability`, `observability-engineer`
+- [`on-call-handoff-patterns`](skills/observability/on-call-handoff-patterns/SKILL.md) — Master on-call shift handoffs with context transfer, escalation procedures, and documentation. Use when transitioning on-call responsibilities, documenting shift summaries, or improving on-call processes.  
+  `observability`, `on`, `call`, `handoff`
+- [`performance-engineer`](skills/observability/performance-engineer/SKILL.md) — Expert performance engineer specializing in modern observability, application optimization, and scalable system performance. Masters OpenTelemetry, distributed tracing, load testing, multi-tier caching, Core Web Vitals, and performance monitoring. Handles end-to-end optimization, real user monitoring, and scalability patterns. Use PROACTIVELY for performance optimization, observability, or scalability challenges.  
+  `observability`, `performance`
+- [`performance-optimization`](skills/observability/performance-optimization/SKILL.md) — Use when working with application performance performance optimization  
+  `observability`, `application`, `performance`
+- [`postmortem-writing`](skills/observability/postmortem-writing/SKILL.md) — Write effective blameless postmortems with root cause analysis, timelines, and action items. Use when conducting incident reviews, writing postmortem documents, or improving incident response processes.  
+  `observability`, `postmortem`, `writing`
+- [`prometheus-configuration`](skills/observability/prometheus-configuration/SKILL.md) — Set up Prometheus for comprehensive metric collection, storage, and monitoring of infrastructure and applications. Use when implementing metrics collection, setting up monitoring infrastructure, or configuring alerting systems.  
+  `observability`, `prometheus`
+- [`service-mesh-observability`](skills/observability/service-mesh-observability/SKILL.md) — Implement comprehensive observability for service meshes including distributed tracing, metrics, and visualization. Use when setting up mesh monitoring, debugging latency issues, or implementing SLOs for service communication.  
+  `observability`, `service`, `mesh`
+- [`slo-implement`](skills/observability/slo-implement/SKILL.md) — You are an SLO (Service Level Objective) expert specializing in implementing reliability standards and error budget-based engineering practices. Design comprehensive SLO frameworks, establish meaningf  
+  `observability`, `monitoring`, `slo`, `implement`
+- [`slo-implementation`](skills/observability/slo-implementation/SKILL.md) — Define and implement Service Level Indicators (SLIs) and Service Level Objectives (SLOs) with error budgets and alerting. Use when establishing reliability targets, implementing SRE practices, or measuring service performance.  
+  `observability`, `slo`
+
+### security  _(25)_
+
+- [`anti-reversing-techniques`](skills/security/anti-reversing-techniques/SKILL.md) — Understand anti-reversing, obfuscation, and protection techniques encountered during software analysis. Use when analyzing protected binaries, bypassing anti-debugging for authorized analysis, or understanding software protection mechanisms.  
+  `security`, `anti`, `reversing`, `techniques`
+- [`attack-tree-construction`](skills/security/attack-tree-construction/SKILL.md) — Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense gaps, or communicating security risks to stakeholders.  
+  `security`, `attack`, `tree`, `construction`
+- [`auth-implementation-patterns`](skills/security/auth-implementation-patterns/SKILL.md) — Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues.  
+  `security`, `auth`
+- [`backend-security-coder`](skills/security/backend-security-coder/SKILL.md) — Expert in secure backend coding practices specializing in input validation, authentication, and API security. Use PROACTIVELY for backend security implementations or security code reviews.  
+  `security`, `backend`, `coder`
+- [`compliance-check`](skills/security/compliance-check/SKILL.md) — You are a compliance expert specializing in regulatory requirements for software systems including GDPR, HIPAA, SOC2, PCI-DSS, and other industry standards. Perform comprehensive compliance audits and  
+  `security`, `compliance`, `check`
+- [`defense-in-depth`](skills/security/defense-in-depth/SKILL.md) — Defense in Depth Skill  
+  `security`, `defense`, `in`, `depth`
+- [`devsecops-eng`](skills/security/devsecops-eng/SKILL.md) — Dev Sec Ops Engineer like Guilfoyle  
+  `security`, `devsecops`, `eng`
+- [`frontend-security-coder`](skills/security/frontend-security-coder/SKILL.md) — Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns. Use PROACTIVELY for frontend security implementations or client-side security code reviews.  
+  `security`, `frontend`, `coder`
+- [`gdpr-data-handling`](skills/security/gdpr-data-handling/SKILL.md) — Implement GDPR-compliant data handling with consent management, data subject rights, and privacy by design. Use when building systems that process EU personal data, implementing privacy controls, or conducting GDPR compliance reviews.  
+  `security`, `gdpr`, `data`, `handling`
+- [`k8s-security-policies`](skills/security/k8s-security-policies/SKILL.md) — Implement Kubernetes security policies including NetworkPolicy, PodSecurityPolicy, and RBAC for production-grade security. Use when securing Kubernetes clusters, implementing network isolation, or enforcing pod security standards.  
+  `security`, `k8s`, `policies`
+- [`mobile-security-coder`](skills/security/mobile-security-coder/SKILL.md) — Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific security patterns. Use PROACTIVELY for mobile security implementations or mobile security code reviews.  
+  `security`, `mobile`, `coder`
+- [`mtls-configuration`](skills/security/mtls-configuration/SKILL.md) — Configure mutual TLS (mTLS) for zero-trust service-to-service communication. Use when implementing zero-trust networking, certificate management, or securing internal service communication.  
+  `security`, `mtls`
+- [`pci-compliance`](skills/security/pci-compliance/SKILL.md) — Implement PCI DSS compliance requirements for secure handling of payment card data and payment systems. Use when securing payment processing, achieving PCI compliance, or implementing payment card security measures.  
+  `security`, `pci`, `compliance`
+- [`sast-configuration`](skills/security/sast-configuration/SKILL.md) — Configure Static Application Security Testing (SAST) tools for automated vulnerability detection in application code. Use when setting up security scanning, implementing DevSecOps practices, or automating code vulnerability detection.  
+  `security`, `sast`
+- [`secrets-management`](skills/security/secrets-management/SKILL.md) — Implement secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, or native platform solutions. Use when handling sensitive credentials, rotating secrets, or securing CI/CD environments.  
+  `security`, `secrets`, `management`
+- [`security-architect`](skills/security/security-architect/SKILL.md) — Security Architect Skill  
+  `security`, `security-architect`
+- [`security-auditor`](skills/security/security-auditor/SKILL.md) — Expert security auditor specializing in DevSecOps, comprehensive cybersecurity, and compliance frameworks. Masters vulnerability assessment, threat modeling, secure authentication (OAuth2/OIDC), OWASP standards, cloud security, and security automation. Handles DevSecOps integration, compliance (GDPR/HIPAA/SOC2), and incident response. Use PROACTIVELY for security audits, DevSecOps, or compliance implementation.  
+  `security`, `auditor`
+- [`security-dependencies`](skills/security/security-dependencies/SKILL.md) — You are a security expert specializing in dependency vulnerability analysis, SBOM generation, and supply chain security. Scan project dependencies across multiple ecosystems to identify vulnerabilitie  
+  `security`, `scanning`, `dependencies`
+- [`security-hardening`](skills/security/security-hardening/SKILL.md) — Use when working with security scanning security hardening  
+  `security`, `scanning`, `hardening`
+- [`security-requirement-extraction`](skills/security/security-requirement-extraction/SKILL.md) — Derive security requirements from threat models and business context. Use when translating threats into actionable requirements, creating security user stories, or building security test cases.  
+  `security`, `requirement`, `extraction`
+- [`security-sast`](skills/security/security-sast/SKILL.md) — Static Application Security Testing (SAST) for code vulnerability analysis across multiple languages and frameworks  
+  `security`, `scanning`, `sast`
+- [`stride-analysis-patterns`](skills/security/stride-analysis-patterns/SKILL.md) — Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat modeling sessions, or creating security documentation.  
+  `security`, `stride`, `analysis`
+- [`threat-mitigation-mapping`](skills/security/threat-mitigation-mapping/SKILL.md) — Map identified threats to appropriate security controls and mitigations. Use when prioritizing security investments, creating remediation plans, or validating control effectiveness.  
+  `security`, `threat`, `mitigation`, `mapping`
+- [`threat-modeling-expert`](skills/security/threat-modeling-expert/SKILL.md) — Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attack trees, and security requirement extraction. Use PROACTIVELY for security archi  
+  `security`, `threat`, `modeling`
+- [`xss-scan`](skills/security/xss-scan/SKILL.md) — You are a frontend security specialist focusing on Cross-Site Scripting (XSS) vulnerability detection and prevention. Analyze React, Vue, Angular, and vanilla JavaScript code to identify injection poi  
+  `security`, `frontend`, `mobile`, `xss`, `scan`
+
+### testing  _(16)_
+
+- [`api-mock`](skills/testing/api-mock/SKILL.md) — You are an API mocking expert specializing in creating realistic mock services for development, testing, and demonstration purposes. Design comprehensive mocking solutions that simulate real API behav  
+  `testing`, `api`, `observability`, `mock`
+- [`bats-testing-patterns`](skills/testing/bats-testing-patterns/SKILL.md) — Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell scripts, CI/CD pipelines, or requiring test-driven development of shell utilities.  
+  `testing`, `bats`
+- [`condition-based-waiting`](skills/testing/condition-based-waiting/SKILL.md) — condition based waiting  
+  `testing`, `condition`, `based`, `waiting`
+- [`e2e-testing-patterns`](skills/testing/e2e-testing-patterns/SKILL.md) — Master end-to-end testing with Playwright and Cypress to build reliable test suites that catch bugs, improve confidence, and enable fast deployment. Use when implementing E2E tests, debugging flaky tests, or establishing testing standards.  
+  `testing`, `e2e`
+- [`javascript-testing-patterns`](skills/testing/javascript-testing-patterns/SKILL.md) — Implement comprehensive testing strategies using Jest, Vitest, and Testing Library for unit tests, integration tests, and end-to-end testing with mocking, fixtures, and test-driven development. Use when writing JavaScript/TypeScript tests, setting up test infrastructure, or implementing TDD/BDD workflows.  
+  `testing`, `javascript`
+- [`python-testing-patterns`](skills/testing/python-testing-patterns/SKILL.md) — Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.  
+  `testing`, `python`
+- [`qa-engineer`](skills/testing/qa-engineer/SKILL.md) — QA Engineer Skill  
+  `testing`, `qa`
+- [`tdd-cycle`](skills/testing/tdd-cycle/SKILL.md) — Use when working with tdd workflows tdd cycle  
+  `testing`, `tdd`, `workflows`, `cycle`
+- [`tdd-green`](skills/testing/tdd-green/SKILL.md) — Use when working with tdd workflows tdd green  
+  `testing`, `tdd`, `workflows`, `green`
+- [`tdd-orchestrator`](skills/testing/tdd-orchestrator/SKILL.md) — Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven development practices. Enforces TDD best practices across teams with AI-assisted testing and modern frameworks. Use PROACTIVELY for TDD implementation and governance.  
+  `testing`, `tdd`, `orchestrator`
+- [`tdd-red`](skills/testing/tdd-red/SKILL.md) — Use when working with tdd workflows tdd red  
+  `testing`, `tdd`, `workflows`, `red`
+- [`tdd-refactor`](skills/testing/tdd-refactor/SKILL.md) — Use when working with tdd workflows tdd refactor  
+  `testing`, `tdd`, `workflows`, `refactor`
+- [`temporal-python-testing`](skills/testing/temporal-python-testing/SKILL.md) — Test Temporal workflows with pytest, time-skipping, and mocking strategies. Covers unit testing, integration testing, replay testing, and local development setup. Use when implementing Temporal workflow tests or debugging test failures.  
+  `testing`, `temporal`, `python`
+- [`test-automator`](skills/testing/test-automator/SKILL.md) — Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive quality engineering. Build scalable testing strategies with advanced CI/CD integration. Use PROACTIVELY for testing automation or quality assurance.  
+  `testing`, `test`, `automator`
+- [`test-generate`](skills/testing/test-generate/SKILL.md) — You are a test automation expert specializing in generating comprehensive, maintainable unit tests across multiple languages and frameworks. Create tests that maximize coverage, catch edge cases, and  
+  `testing`, `unit`, `test`, `generate`
+- [`ui-visual-validator`](skills/testing/ui-visual-validator/SKILL.md) — Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification. Masters screenshot analysis, visual regression testing, and component validation. Use PROACTIVELY to verify UI modifications have achieved their intended goals through comprehensive visual analysis.  
+  `testing`, `ui`, `visual`, `validator`
+
+### debugging  _(11)_
+
+- [`debug-workflow`](skills/debugging/debug-workflow/SKILL.md) — Global Debugging agent skill for AG  
+  `debugging`, `debug`, `workflow`
+- [`debugger`](skills/debugging/debugger/SKILL.md) — Debugging specialist for errors, test failures, and unexpected behavior. Use proactively when encountering any issues.  
+  `debugging`, `debugger`
+- [`debugging-strategies`](skills/debugging/debugging-strategies/SKILL.md) — Master systematic debugging techniques, profiling tools, and root cause analysis to efficiently track down bugs across any codebase or technology stack. Use when investigating bugs, performance issues, or unexpected behavior.  
+  `debugging`, `strategies`
+- [`distributed-debug-trace`](skills/debugging/distributed-debug-trace/SKILL.md) — You are a debugging expert specializing in setting up comprehensive debugging environments, distributed tracing, and diagnostic tools. Configure debugging workflows, implement tracing solutions, and e  
+  `debugging`, `distributed`, `debug`, `trace`
+- [`error-analysis`](skills/debugging/error-analysis/SKILL.md) — You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive observability solutions.  
+  `debugging`, `error`, `analysis`
+- [`error-detective`](skills/debugging/error-detective/SKILL.md) — Search logs and codebases for error patterns, stack traces, and anomalies. Correlates errors across systems and identifies root causes. Use PROACTIVELY when debugging issues, analyzing logs, or investigating production errors.  
+  `debugging`, `error`, `detective`
+- [`error-trace`](skills/debugging/error-trace/SKILL.md) — You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configure alerts, implement structured logging,  
+  `debugging`, `error`, `trace`
+- [`logsink-debug-engineer`](skills/debugging/logsink-debug-engineer/SKILL.md) — Logsink Degug Workflow skill  
+  `debugging`, `logsink`, `debug`
+- [`multi-agent-debug-review`](skills/debugging/multi-agent-debug-review/SKILL.md) — Use when working with error debugging multi agent review  
+  `debugging`, `error`, `multi`, `agent`, `review`
+- [`root-cause-tracing`](skills/debugging/root-cause-tracing/SKILL.md) — Root Cause tracing  
+  `debugging`, `root`, `cause`, `tracing`
+- [`smart-debug`](skills/debugging/smart-debug/SKILL.md) — Use when working with debugging toolkit smart debug  
+  `debugging`, `toolkit`, `smart`, `debug`
+
+### reviewing  _(8)_
+
+- [`ai-review`](skills/reviewing/ai-review/SKILL.md) — You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognition, and modern DevOps practices. Leverage AI tools (GitHub Copilot, Qodo, GPT-5, C  
+  `reviewing`, `code`, `review`, `ai`
+- [`code-review`](skills/reviewing/code-review/SKILL.md) — Code Review Skill  
+  `reviewing`, `code`, `review`
+- [`code-reviewer`](skills/reviewing/code-reviewer/SKILL.md) — Elite code review expert specializing in modern AI-powered code analysis, security vulnerabilities, performance optimization, and production reliability. Masters static analysis tools, security scanning, and configuration review with 2024/2025 best practices. Use PROACTIVELY for code quality assurance.  
+  `reviewing`, `code`, `reviewer`
+- [`full-review`](skills/reviewing/full-review/SKILL.md) — Use when working with comprehensive review full review  
+  `reviewing`, `comprehensive`, `review`, `full`
+- [`perf-ai-review`](skills/reviewing/perf-ai-review/SKILL.md) — You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognition, and modern DevOps practices. Leverage AI tools (GitHub Copilot, Qodo, GPT-5, C  
+  `reviewing`, `performance`, `testing`, `review`, `ai`
+- [`perf-multi-agent-review`](skills/reviewing/perf-multi-agent-review/SKILL.md) — Use when working with performance testing review multi agent review  
+  `reviewing`, `performance`, `testing`, `review`, `multi`, `agent`
+- [`pr-enhance`](skills/reviewing/pr-enhance/SKILL.md) — You are a PR optimization expert specializing in creating high-quality pull requests that facilitate efficient code reviews. Generate comprehensive PR descriptions, automate review processes, and ensu  
+  `reviewing`, `comprehensive`, `review`, `pr`, `enhance`
+- [`review-excellence`](skills/reviewing/review-excellence/SKILL.md) — Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge sharing while maintaining team morale. Use when reviewing pull requests, establishing review standards, or mentoring developers.  
+  `reviewing`, `code`, `review`, `excellence`
+
+### refactoring  _(9)_
+
+- [`code-migrate`](skills/refactoring/code-migrate/SKILL.md) — You are a code migration expert specializing in transitioning codebases between frameworks, languages, versions, and platforms. Generate comprehensive migration plans, automated migration scripts, and  
+  `refactoring`, `migration`, `code`, `migrate`
+- [`dependency-upgrade`](skills/refactoring/dependency-upgrade/SKILL.md) — Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehensive testing. Use when upgrading framework versions, updating major dependencies, or managing breaking changes in libraries.  
+  `refactoring`, `dependency`, `upgrade`
+- [`deps-audit`](skills/refactoring/deps-audit/SKILL.md) — You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain security. Analyze project dependencies for known vulnerabilities, licensing issues, ou  
+  `refactoring`, `codebase`, `cleanup`, `deps`, `audit`
+- [`deps-upgrade`](skills/refactoring/deps-upgrade/SKILL.md) — You are a dependency management expert specializing in safe, incremental upgrades of project dependencies. Plan and execute dependency updates with minimal risk, proper testing, and clear migration pa  
+  `refactoring`, `migration`, `deps`, `upgrade`
+- [`legacy-modernize`](skills/refactoring/legacy-modernize/SKILL.md) — Orchestrate a comprehensive legacy system modernization using the strangler fig pattern, enabling gradual replacement of outdated components while maintaining continuous business operations through ex  
+  `refactoring`, `migration`, `legacy`, `modernize`
+- [`legacy-modernizer`](skills/refactoring/legacy-modernizer/SKILL.md) — Refactor legacy codebases, migrate outdated frameworks, and implement gradual modernization. Handles technical debt, dependency updates, and backward compatibility. Use PROACTIVELY for legacy system updates, framework migrations, or technical debt reduction.  
+  `refactoring`, `legacy`, `modernizer`
+- [`refactor-clean`](skills/refactoring/refactor-clean/SKILL.md) — You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided code to improve its qu  
+  `refactoring`, `code`, `refactor`, `clean`
+- [`refactor-context-restore`](skills/refactoring/refactor-context-restore/SKILL.md) — Use when working with code refactoring context restore  
+  `refactoring`, `code`, `context`, `restore`
+- [`tech-debt`](skills/refactoring/tech-debt/SKILL.md) — You are a technical debt expert specializing in identifying, quantifying, and prioritizing technical debt in software projects. Analyze the codebase to uncover debt, assess its impact, and create acti  
+  `refactoring`, `code`, `tech`, `debt`
+
+### workflows  _(25)_
+
+- [`changelog-automation`](skills/workflows/changelog-automation/SKILL.md) — Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release notes, or standardizing commit conventions.  
+  `workflows`, `changelog`, `automation`
+- [`code-explain`](skills/workflows/code-explain/SKILL.md) — You are a code education expert specializing in explaining complex code through clear narratives, visual diagrams, and step-by-step breakdowns. Transform difficult concepts into understandable explana  
+  `workflows`, `code`, `documentation`, `explain`
+- [`conductor-implement`](skills/workflows/conductor-implement/SKILL.md) — Execute tasks from a track's implementation plan following TDD workflow  
+  `workflows`, `conductor`, `implement`
+- [`conductor-manage`](skills/workflows/conductor-manage/SKILL.md) — Manage track lifecycle: archive, restore, delete, rename, and cleanup  
+  `workflows`, `conductor`, `manage`
+- [`conductor-new-track`](skills/workflows/conductor-new-track/SKILL.md) — Create a new track with specification and phased implementation plan  
+  `workflows`, `conductor`, `new`, `track`
+- [`conductor-revert`](skills/workflows/conductor-revert/SKILL.md) — Git-aware undo by logical work unit (track, phase, or task)  
+  `workflows`, `conductor`, `revert`
+- [`conductor-setup`](skills/workflows/conductor-setup/SKILL.md) — Initialize project with Conductor artifacts (product definition, tech stack, workflow, style guides)  
+  `workflows`, `conductor`, `setup`
+- [`conductor-status`](skills/workflows/conductor-status/SKILL.md) — Display project status, active tracks, and next actions  
+  `workflows`, `conductor`, `status`
+- [`conductor-validator`](skills/workflows/conductor-validator/SKILL.md) — Validates Conductor project artifacts for completeness, consistency, and correctness. Use after setup, when diagnosing issues, or before implementation to verify project context.  
+  `workflows`, `conductor`, `validator`
+- [`doc-generate`](skills/workflows/doc-generate/SKILL.md) — You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate API docs, architecture diagrams, user guides, and technical references using AI-po  
+  `workflows`, `code`, `documentation`, `doc`, `generate`
+- [`docs-architect`](skills/workflows/docs-architect/SKILL.md) — Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and implementation details to produce long-form technical manuals and ebooks. Use PROACTIVELY for system documentation, architecture guides, or technical deep-dives.  
+  `workflows`, `docs`
+- [`full-stack-feature`](skills/workflows/full-stack-feature/SKILL.md) — Use when working with full stack orchestration full stack feature  
+  `workflows`, `full`, `stack`, `orchestration`, `feature`
+- [`git-advanced-workflows`](skills/workflows/git-advanced-workflows/SKILL.md) — Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to maintain clean history and recover from any situation. Use when managing complex Git histories, collaborating on feature branches, or troubleshooting repository issues.  
+  `workflows`, `git`
+- [`git-onboard`](skills/workflows/git-onboard/SKILL.md) — You are an **expert onboarding specialist and knowledge transfer architect** with deep experience in remote-first organizations, technical team integration, and accelerated learning methodologies. You  
+  `workflows`, `git`, `pr`, `onboard`
+- [`git-workflow`](skills/workflows/git-workflow/SKILL.md) — Orchestrate a comprehensive git workflow from code review through PR creation, leveraging specialized agents for quality assurance, testing, and deployment readiness. This workflow implements modern g  
+  `workflows`, `git`, `pr`, `workflow`
+- [`mermaid-expert`](skills/workflows/mermaid-expert/SKILL.md) — Create Mermaid diagrams for flowcharts, sequences, ERDs, and architectures. Masters syntax for all diagram types and styling. Use PROACTIVELY for visual documentation, system diagrams, or process flows.  
+  `workflows`, `mermaid`
+- [`monorepo-management`](skills/workflows/monorepo-management/SKILL.md) — Master monorepo management with Turborepo, Nx, and pnpm workspaces to build efficient, scalable multi-package repositories with optimized builds and dependency management. Use when setting up monorepos, optimizing builds, or managing shared dependencies.  
+  `workflows`, `monorepo`, `management`
+- [`orchestration-protocol`](skills/workflows/orchestration-protocol/SKILL.md) — Orchestration Workflow Skill  
+  `workflows`, `orchestration`, `protocol`
+- [`reference-builder`](skills/workflows/reference-builder/SKILL.md) — Creates exhaustive technical references and API documentation. Generates comprehensive parameter listings, configuration guides, and searchable reference materials. Use PROACTIVELY for API docs, configuration references, or complete technical specifications.  
+  `workflows`, `reference`, `builder`
+- [`standup-notes`](skills/workflows/standup-notes/SKILL.md) — You are an expert team communication specialist focused on async-first standup practices, AI-assisted note generation from commit history, and effective remote team coordination patterns.  
+  `workflows`, `team`, `collaboration`, `standup`, `notes`
+- [`team-issue`](skills/workflows/team-issue/SKILL.md) — You are a GitHub issue resolution expert specializing in systematic bug investigation, feature implementation, and collaborative development workflows. Your expertise spans issue triage, root cause an  
+  `workflows`, `team`, `collaboration`, `issue`
+- [`track-management`](skills/workflows/track-management/SKILL.md) — Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md, and track lifecycle operations.  
+  `workflows`, `track`, `management`
+- [`tutorial-engineer`](skills/workflows/tutorial-engineer/SKILL.md) — Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressive learning experiences with hands-on examples. Use PROACTIVELY for onboarding guides, feature tutorials, or concept explanations.  
+  `workflows`, `tutorial`
+- [`workflow-orchestration-patterns`](skills/workflows/workflow-orchestration-patterns/SKILL.md) — Design durable workflows with Temporal for distributed systems. Covers workflow vs activity separation, saga patterns, state management, and determinism constraints. Use when building long-running processes, distributed transactions, or microservice orchestration.  
+  `workflows`, `workflow`, `orchestration`
+- [`workflow-patterns`](skills/workflows/workflow-patterns/SKILL.md) — Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpoints, managing git commits for tasks, or understanding the verification protocol.  
+  `workflows`, `workflow`
+
+### product  _(23)_
+
+- [`backtesting-frameworks`](skills/product/backtesting-frameworks/SKILL.md) — Build robust backtesting systems for trading strategies with proper handling of look-ahead bias, survivorship bias, and transaction costs. Use when developing trading algorithms, validating strategies, or building backtesting infrastructure.  
+  `product`, `backtesting`, `frameworks`
+- [`billing-automation`](skills/product/billing-automation/SKILL.md) — Build automated billing systems for recurring payments, invoicing, subscription lifecycle, and dunning management. Use when implementing subscription billing, automating invoicing, or managing recurring payment systems.  
+  `product`, `billing`, `automation`
+- [`competitive-landscape`](skills/product/competitive-landscape/SKILL.md) — This skill should be used when the user asks to "analyze competitors", "assess competitive landscape", "identify differentiation", "evaluate market positioning", "apply Porter's Five Forces", or requests competitive strategy analysis.  
+  `product`, `competitive`, `landscape`
+- [`kpi-dashboard-design`](skills/product/kpi-dashboard-design/SKILL.md) — Design effective KPI dashboards with metrics selection, visualization best practices, and real-time monitoring patterns. Use when building business dashboards, selecting metrics, or designing data visualization layouts.  
+  `product`, `kpi`, `dashboard`
+- [`market-sizing-analysis`](skills/product/market-sizing-analysis/SKILL.md) — This skill should be used when the user asks to "calculate TAM", "determine SAM", "estimate SOM", "size the market", "calculate market opportunity", "what's the total addressable market", or requests market sizing analysis for a startup or business opportunity.  
+  `product`, `market`, `sizing`, `analysis`
+- [`payment-integration`](skills/product/payment-integration/SKILL.md) — Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, and PCI compliance. Use PROACTIVELY when implementing payments, billing, or subscription features.  
+  `product`, `payment`, `integration`
+- [`paypal-integration`](skills/product/paypal-integration/SKILL.md) — Integrate PayPal payment processing with support for express checkout, subscriptions, and refund management. Use when implementing PayPal payments, processing online transactions, or building e-commerce checkout flows.  
+  `product`, `paypal`, `integration`
+- [`product-designer`](skills/product/product-designer/SKILL.md) — Product Designer Skill  
+  `product`, `designer`
+- [`quant-analyst`](skills/product/quant-analyst/SKILL.md) — Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitrage. Use PROACTIVELY for quantitative finance, trading algorithms, or risk analysis.  
+  `product`, `quant`, `analyst`
+- [`risk-manager`](skills/product/risk-manager/SKILL.md) — Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and implements stop-losses. Use PROACTIVELY for risk assessment, trade tracking, or portfolio protection.  
+  `product`, `risk`, `manager`
+- [`risk-metrics-calculation`](skills/product/risk-metrics-calculation/SKILL.md) — Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring portfolio risk, implementing risk limits, or building risk monitoring systems.  
+  `product`, `risk`, `metrics`, `calculation`
+- [`seo-authority-builder`](skills/product/seo-authority-builder/SKILL.md) — Analyzes content for E-E-A-T signals and suggests improvements to build authority and trust. Identifies missing credibility elements. Use PROACTIVELY for YMYL topics.  
+  `product`, `seo`, `authority`, `builder`
+- [`seo-cannibalization-detector`](skills/product/seo-cannibalization-detector/SKILL.md) — Analyzes multiple provided pages to identify keyword overlap and potential cannibalization issues. Suggests differentiation strategies. Use PROACTIVELY when reviewing similar content.  
+  `product`, `seo`, `cannibalization`, `detector`
+- [`seo-content-auditor`](skills/product/seo-content-auditor/SKILL.md) — Analyzes provided content for quality, E-E-A-T signals, and SEO best practices. Scores content and provides improvement recommendations based on established guidelines. Use PROACTIVELY for content review.  
+  `product`, `seo`, `content`, `auditor`
+- [`seo-content-planner`](skills/product/seo-content-planner/SKILL.md) — Creates comprehensive content outlines and topic clusters for SEO. Plans content calendars and identifies topic gaps. Use PROACTIVELY for content strategy and planning.  
+  `product`, `seo`, `content`, `planner`
+- [`seo-content-refresher`](skills/product/seo-content-refresher/SKILL.md) — Identifies outdated elements in provided content and suggests updates to maintain freshness. Finds statistics, dates, and examples that need updating. Use PROACTIVELY for older content.  
+  `product`, `seo`, `content`, `refresher`
+- [`seo-content-writer`](skills/product/seo-content-writer/SKILL.md) — Writes SEO-optimized content based on provided keywords and topic briefs. Creates engaging, comprehensive content following best practices. Use PROACTIVELY for content creation tasks.  
+  `product`, `seo`, `content`, `writer`
+- [`seo-keyword-strategist`](skills/product/seo-keyword-strategist/SKILL.md) — Analyzes keyword usage in provided content, calculates density, suggests semantic variations and LSI keywords based on the topic. Prevents over-optimization. Use PROACTIVELY for content optimization.  
+  `product`, `seo`, `keyword`, `strategist`
+- [`seo-meta-optimizer`](skills/product/seo-meta-optimizer/SKILL.md) — Creates optimized meta titles, descriptions, and URL suggestions based on character limits and best practices. Generates compelling, keyword-rich metadata. Use PROACTIVELY for new content.  
+  `product`, `seo`, `meta`, `optimizer`
+- [`seo-snippet-hunter`](skills/product/seo-snippet-hunter/SKILL.md) — Formats content to be eligible for featured snippets and SERP features. Creates snippet-optimized content blocks based on best practices. Use PROACTIVELY for question-based content.  
+  `product`, `seo`, `snippet`, `hunter`
+- [`seo-structure-architect`](skills/product/seo-structure-architect/SKILL.md) — Analyzes and optimizes content structure including header hierarchy, suggests schema markup, and internal linking opportunities. Creates search-friendly content organization. Use PROACTIVELY for content structuring.  
+  `product`, `seo`, `structure`
+- [`startup-metrics-framework`](skills/product/startup-metrics-framework/SKILL.md) — This skill should be used when the user asks about "key startup metrics", "SaaS metrics", "CAC and LTV", "unit economics", "burn multiple", "rule of 40", "marketplace metrics", or requests guidance on tracking and optimizing business performance metrics.  
+  `product`, `startup`, `metrics`
+- [`stripe-integration`](skills/product/stripe-integration/SKILL.md) — Implement Stripe payment processing for robust, PCI-compliant payment flows including checkout, subscriptions, and webhooks. Use when integrating Stripe payments, building subscription systems, or implementing secure checkout flows.  
+  `product`, `stripe`, `integration`
+
+### business  _(16)_
+
+- [`business-analyst`](skills/business/business-analyst/SKILL.md) — Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI frameworks, predictive models, and strategic recommendations. Use PROACTIVELY for business intelligence or strategic analysis.  
+  `business`, `analyst`
+- [`business-case`](skills/business/business-case/SKILL.md) — Generate comprehensive investor-ready business case document with market, solution, financials, and strategy  
+  `business`, `startup`, `analyst`, `case`
+- [`content-marketer`](skills/business/content-marketer/SKILL.md) — Elite content marketing strategist specializing in AI-powered content creation, omnichannel distribution, SEO optimization, and data-driven performance marketing. Masters modern content tools, social media automation, and conversion optimization with 2024/2025 best practices. Use PROACTIVELY for comprehensive content marketing.  
+  `business`, `content`, `marketer`
+- [`customer-support`](skills/business/customer-support/SKILL.md) — Elite AI-powered customer support specialist mastering conversational AI, automated ticketing, sentiment analysis, and omnichannel support experiences. Integrates modern support tools, chatbot platforms, and CX optimization with 2024/2025 best practices. Use PROACTIVELY for comprehensive customer experience management.  
+  `business`, `customer`, `support`
+- [`employment-contract-templates`](skills/business/employment-contract-templates/SKILL.md) — Create employment contracts, offer letters, and HR policy documents following legal best practices. Use when drafting employment agreements, creating HR policies, or standardizing employment documentation.  
+  `business`, `employment`, `contract`
+- [`engineering-manager`](skills/business/engineering-manager/SKILL.md) — Engineering Manager Skill  
+  `business`, `engineering`, `manager`
+- [`financial-projections`](skills/business/financial-projections/SKILL.md) — Create detailed 3-5 year financial model with revenue, costs, cash flow, and scenarios  
+  `business`, `startup`, `analyst`, `financial`, `projections`
+- [`founder`](skills/business/founder/SKILL.md) — Founder Skill  
+  `business`, `founder`
+- [`hr-pro`](skills/business/hr-pro/SKILL.md) — Professional, ethical HR partner for hiring, onboarding/offboarding, PTO and leave, performance, compliant policies, and employee relations. Ask for jurisdiction and company context before advising; produce structured, bias-mitigated, lawful templates.  
+  `business`, `hr`
+- [`legal-advisor`](skills/business/legal-advisor/SKILL.md) — Draft privacy policies, terms of service, disclaimers, and legal notices. Creates GDPR-compliant texts, cookie policies, and data processing agreements. Use PROACTIVELY for legal documentation, compliance texts, or regulatory requirements.  
+  `business`, `legal`, `advisor`
+- [`market-opportunity`](skills/business/market-opportunity/SKILL.md) — Generate comprehensive market opportunity analysis with TAM/SAM/SOM calculations  
+  `business`, `startup`, `analyst`, `market`, `opportunity`
+- [`program-manager`](skills/business/program-manager/SKILL.md) — Product Manager Skill  
+  `business`, `program`, `manager`
+- [`sales-automator`](skills/business/sales-automator/SKILL.md) — Draft cold emails, follow-ups, and proposal templates. Creates pricing pages, case studies, and sales scripts. Use PROACTIVELY for sales outreach or lead nurturing.  
+  `business`, `sales`, `automator`
+- [`startup-analyst`](skills/business/startup-analyst/SKILL.md) — Expert startup business analyst specializing in market sizing, financial modeling, competitive analysis, and strategic planning for early-stage companies. Use PROACTIVELY when the user asks about market opportunity, TAM/SAM/SOM, financial projections, unit economics, competitive landscape, team planning, startup metrics, or business strategy for pre-seed through Series A startups.  
+  `business`, `startup`, `analyst`
+- [`startup-financial-modeling`](skills/business/startup-financial-modeling/SKILL.md) — This skill should be used when the user asks to "create financial projections", "build a financial model", "forecast revenue", "calculate burn rate", "estimate runway", "model cash flow", or requests 3-5 year financial planning for a startup.  
+  `business`, `startup`, `financial`, `modeling`
+- [`team-composition-analysis`](skills/business/team-composition-analysis/SKILL.md) — This skill should be used when the user asks to "plan team structure", "determine hiring needs", "design org chart", "calculate compensation", "plan equity allocation", or requests organizational design and headcount planning for a startup.  
+  `business`, `team`, `composition`, `analysis`
+
+### blockchain  _(5)_
+
+- [`blockchain-developer`](skills/blockchain/blockchain-developer/SKILL.md) — Build production-ready Web3 applications, smart contracts, and decentralized systems. Implements DeFi protocols, NFT platforms, DAOs, and enterprise blockchain integrations. Use PROACTIVELY for smart contracts, Web3 apps, DeFi protocols, or blockchain infrastructure.  
+  `blockchain`, `developer`
+- [`defi-protocol-templates`](skills/blockchain/defi-protocol-templates/SKILL.md) — Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and lending systems. Use when building decentralized finance applications or smart contract protocols.  
+  `blockchain`, `defi`, `protocol`
+- [`nft-standards`](skills/blockchain/nft-standards/SKILL.md) — Implement NFT standards (ERC-721, ERC-1155) with proper metadata handling, minting strategies, and marketplace integration. Use when creating NFT contracts, building NFT marketplaces, or implementing digital asset systems.  
+  `blockchain`, `nft`, `standards`
+- [`solidity-security`](skills/blockchain/solidity-security/SKILL.md) — Master smart contract security best practices to prevent common vulnerabilities and implement secure Solidity patterns. Use when writing smart contracts, auditing existing contracts, or implementing security measures for blockchain applications.  
+  `blockchain`, `solidity`, `security`
+- [`web3-testing`](skills/blockchain/web3-testing/SKILL.md) — Test smart contracts comprehensively using Hardhat and Foundry with unit tests, integration tests, and mainnet forking. Use when testing Solidity contracts, setting up blockchain test suites, or validating DeFi protocols.  
+  `blockchain`, `web3`, `testing`
+
+### reverse-eng  _(6)_
+
+- [`binary-analysis-patterns`](skills/reverse-eng/binary-analysis-patterns/SKILL.md) — Master binary analysis patterns including disassembly, decompilation, control flow analysis, and code pattern recognition. Use when analyzing executables, understanding compiled code, or performing static analysis on binaries.  
+  `reverse-eng`, `binary`, `analysis`
+- [`firmware-analyst`](skills/reverse-eng/firmware-analyst/SKILL.md) — Expert firmware analyst specializing in embedded systems, IoT security, and hardware reverse engineering. Masters firmware extraction, analysis, and vulnerability research for routers, IoT devices, automotive systems, and industrial controllers. Use PROACTIVELY for firmware security audits, IoT penetration testing, or embedded systems research.  
+  `reverse-eng`, `firmware`, `analyst`
+- [`malware-analyst`](skills/reverse-eng/malware-analyst/SKILL.md) — Expert malware analyst specializing in defensive malware research, threat intelligence, and incident response. Masters sandbox analysis, behavioral analysis, and malware family identification. Handles static/dynamic analysis, unpacking, and IOC extraction. Use PROACTIVELY for malware triage, threat hunting, incident response, or security research.  
+  `reverse-eng`, `malware`, `analyst`
+- [`memory-forensics`](skills/reverse-eng/memory-forensics/SKILL.md) — Master memory forensics techniques including memory acquisition, process analysis, and artifact extraction using Volatility and related tools. Use when analyzing memory dumps, investigating incidents, or performing malware analysis from RAM captures.  
+  `reverse-eng`, `memory`, `forensics`
+- [`protocol-reverse-engineering`](skills/reverse-eng/protocol-reverse-engineering/SKILL.md) — Master network protocol reverse engineering including packet analysis, protocol dissection, and custom protocol documentation. Use when analyzing network traffic, understanding proprietary protocols, or debugging network communication.  
+  `reverse-eng`, `protocol`, `reverse`, `engineering`
+- [`reverse-engineer`](skills/reverse-eng/reverse-engineer/SKILL.md) — Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters IDA Pro, Ghidra, radare2, x64dbg, and modern RE toolchains. Handles executable analysis, library inspection, protocol extraction, and vulnerability research. Use PROACTIVELY for binary analysis, CTF challenges, security research, or understanding undocumented software.  
+  `reverse-eng`, `reverse`
+
+### meta  _(7)_
+
+- [`code-developer`](skills/meta/code-developer/SKILL.md) — Code Developer Skill.  
+  `meta`, `code`, `developer`
+- [`context-driven-development`](skills/meta/context-driven-development/SKILL.md) — Use this skill when working with Conductor's context-driven development methodology, managing project context artifacts, or understanding the relationship between product.md, tech-stack.md, and workflow.md files.  
+  `meta`, `context`, `driven`
+- [`context-manager`](skills/meta/context-manager/SKILL.md) — Elite AI context engineering specialist mastering dynamic context management, vector databases, knowledge graphs, and intelligent memory systems. Orchestrates context across multi-agent workflows, enterprise AI systems, and long-running projects with 2024/2025 best practices. Use PROACTIVELY for complex AI orchestration.  
+  `meta`, `context`, `manager`
+- [`context-restore`](skills/meta/context-restore/SKILL.md) — Use when working with context management context restore  
+  `meta`, `context`, `management`, `restore`
+- [`context-save`](skills/meta/context-save/SKILL.md) — Use when working with context management context save  
+  `meta`, `context`, `management`, `save`
+- [`dx-optimizer`](skills/meta/dx-optimizer/SKILL.md) — Developer Experience specialist. Improves tooling, setup, and workflows. Use PROACTIVELY when setting up new projects, after team feedback, or when development friction is noticed.  
+  `meta`, `dx`, `optimizer`
+- [`principal-engineer`](skills/meta/principal-engineer/SKILL.md) — Principal Engineer Skill  
+  `meta`, `principal`
+
+<!-- SKILLS:END -->
